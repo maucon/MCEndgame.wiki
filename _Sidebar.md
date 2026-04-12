@@ -1,3 +1,5 @@
+󠀁󠁨󠁥󠁬󠁬󠁯󠀠󠁨󠁥󠁲󠁥󠀠󠀺󠀳󠁿
+
 ### [Home](https://github.com/maucon/MCEndgame-fabric/wiki)
 
 ***
