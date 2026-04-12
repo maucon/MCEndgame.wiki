@@ -1,5 +1,3 @@
-# Commands
-
 This page lists every **chat command** registered by MCEndgame and what it does. Commands run on the **logical server** (single-player included).
 
 **Permission note:** Commands marked *Moderator* use Minecraft’s moderator permission check (`DefaultPermissions.MODERATORS`). On a dedicated server that usually means players who are *
