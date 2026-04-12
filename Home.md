@@ -1,3 +1,4 @@
+![MCEndgame Banner](https://raw.githubusercontent.com/maucon/MCEndgame-fabric/master/assets/images/banner.png)
 Welcome to the **MCEndgame** wiki! This wiki is written for **players** and explains what the mod adds, how to get started, and where to find detailed guides.
 
 ## What is MCEndgame?
