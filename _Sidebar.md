@@ -4,7 +4,7 @@
 ***
 ### Gameplay
 * [Dungeon Device](https://github.com/maucon/MCEndgame-fabric/wiki/Dungeon-Device)
-* Dungeons
+* [Dungeons](https://github.com/maucon/MCEndgame-fabric/wiki/Dungeons)
 * Enemies
   * [Loot Goblins](https://github.com/maucon/MCEndgame-fabric/wiki/Loot-Goblin)
   * [Elites](https://github.com/maucon/MCEndgame-fabric/wiki/Elites)
