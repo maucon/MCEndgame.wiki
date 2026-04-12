@@ -20,7 +20,7 @@
 ### Loot
 * Equipment
   * Normal Items
-  * Unique Items
+  * [Unique Items](https://github.com/maucon/MCEndgame-fabric/wiki/Unique-Items)
 * Custom Attributes
 * Crystals
   * Crystal Forge
