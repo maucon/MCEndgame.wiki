@@ -3,7 +3,7 @@
 ### [Getting Started](https://github.com/maucon/MCEndgame-fabric/wiki/Getting-Started)
 ***
 ### Gameplay
-* Dungeon Device
+* [Dungeon Device](https://github.com/maucon/MCEndgame-fabric/wiki/Dungeon-Device)
 * Dungeons
 * Enemies
   * [Loot Goblins](https://github.com/maucon/MCEndgame-fabric/wiki/Loot-Goblin)
