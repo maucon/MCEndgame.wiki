@@ -21,4 +21,4 @@
 * Totems
 * Aspects
 ***
-### Commands
+### [Commands](https://github.com/maucon/MCEndgame-fabric/wiki/Commands)
