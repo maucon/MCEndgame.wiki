@@ -1,0 +1,1 @@
+_Mostly AI-generated right now, will improve it progressively._
