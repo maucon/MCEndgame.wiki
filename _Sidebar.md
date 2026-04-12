@@ -1,5 +1,4 @@
-󠀁󠁨󠁥󠁬󠁬󠁯󠀠󠁨󠁥󠁲󠁥󠀠󠀺󠀳󠁿
-
+***
 ### [Home](https://github.com/maucon/MCEndgame-fabric/wiki)
 
 ***
@@ -32,3 +31,4 @@
 ***
 
 ### [Commands](https://github.com/maucon/MCEndgame-fabric/wiki/Commands)
+***
