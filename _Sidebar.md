@@ -21,7 +21,7 @@
 * Equipment
   * [Normal Items](https://github.com/maucon/MCEndgame-fabric/wiki/Normal-Items)
   * [Unique Items](https://github.com/maucon/MCEndgame-fabric/wiki/Unique-Items)
-* Custom Attributes
+* [Custom Attributes](https://github.com/maucon/MCEndgame-fabric/wiki/Custom-Attributes)
 * Crystals
   * Crystal Forge
 * Totems
