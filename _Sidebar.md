@@ -6,7 +6,7 @@
 * Dungeon Device
 * Dungeons
 * Enemies
-  * Loot Goblin
+  * [Loot Goblin](https://github.com/maucon/MCEndgame-fabric/wiki/Loot-Goblin)
   * Elite
 * Bosses
 * Totem Encounter
