@@ -1,4 +1,4 @@
-**Elites** are dungeon enemies with a **stronger stat package**, a **fixed size boost**, a **permanent Raid Omen** effect, and a guaranteed **bonus aspect item** on death. Like [Loot Goblins](Loot-Goblins.md), elite is a **flag** on a normal dungeon mob, not a separate mob type.
+**Elites** are dungeon enemies with a **stronger stat package**, a **fixed size boost**, a **permanent Raid Omen** effect, and a guaranteed **bonus aspect item** on death. Like [Loot Goblins](Loot-Goblins), elite is a **flag** on a normal dungeon mob, not a separate mob type.
 
 ---
 
