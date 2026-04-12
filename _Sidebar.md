@@ -19,7 +19,7 @@
 
 ### Loot
 * Equipment
-  * Normal Items
+  * [Normal Items](https://github.com/maucon/MCEndgame-fabric/wiki/Normal-Items)
   * [Unique Items](https://github.com/maucon/MCEndgame-fabric/wiki/Unique-Items)
 * Custom Attributes
 * Crystals
