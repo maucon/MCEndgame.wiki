@@ -8,7 +8,7 @@
 * Enemies
   * [Loot Goblins](https://github.com/maucon/MCEndgame-fabric/wiki/Loot-Goblin)
   * [Elites](https://github.com/maucon/MCEndgame-fabric/wiki/Elite)
-* Bosses
+* [Bosses](https://github.com/maucon/MCEndgame-fabric/wiki/Bosses)
 * Totem Encounter
 ***
 ### Loot
