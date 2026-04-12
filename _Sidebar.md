@@ -1,9 +1,7 @@
-## Table of Contents
-
 ### [Home](https://github.com/maucon/MCEndgame-fabric/wiki)
-
+***
 ### [Getting Started](https://github.com/maucon/MCEndgame-fabric/wiki/Getting-Started)
-
+***
 ### Gameplay
 * Dungeon Device
 * Dungeons
@@ -12,7 +10,7 @@
   * Elite
 * Bosses
 * Totem Encounter
-
+***
 ### Loot
 * Equipment
   * Normal Items
@@ -22,5 +20,5 @@
   * Crystal Forge
 * Totems
 * Aspects
-
+***
 ### Commands
