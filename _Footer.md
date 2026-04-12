@@ -1,1 +1,1 @@
-_Mostly AI-generated right now, will improve it progressively._
+_Mostly AI-generated right now, will improve it progressively_
