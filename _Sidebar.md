@@ -1,28 +1,26 @@
-Table of Contents
-* Home
+## Table of Contents
 
-* Getting Started
-  * Installation
-  * Dependencies
-  * Building from Source
+### [Home](https://github.com/maucon/MCEndgame-fabric/wiki)
 
-* Gameplay
-  * Dungeon Device
-  * Dungeons
-  * Enemies
-    * Loot Goblin
-    * Elite
-  * Bosses
-  * Totem Encounter
+### [Getting Started](https://github.com/maucon/MCEndgame-fabric/wiki/Getting-Started)
 
-* Loot
-  * Equipment
-    * Normal Items
-    * Unique Items
-  * Custom Attributes
-  * Crystals
-    * Crystal Forge
-  * Totems
-  * Aspects
+### Gameplay
+* Dungeon Device
+* Dungeons
+* Enemies
+  * Loot Goblin
+  * Elite
+* Bosses
+* Totem Encounter
 
-* Commands
+### Loot
+* Equipment
+  * Normal Items
+  * Unique Items
+* Custom Attributes
+* Crystals
+  * Crystal Forge
+* Totems
+* Aspects
+
+### Commands
