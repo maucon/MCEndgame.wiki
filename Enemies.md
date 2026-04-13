@@ -53,5 +53,3 @@ They can be identified by their armor trims.
 
 Elites are stronger and larger enemies with red skull particles.<br>
 They are guaranteed to drop an aspect item.
-
----
