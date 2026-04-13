@@ -19,7 +19,6 @@
 * Equipment
 * [Custom Attributes](https://github.com/maucon/MCEndgame-fabric/wiki/Custom-Attributes)
 * Crystals
-  * Crystal Forge
 * Totems
 * Aspects
 
