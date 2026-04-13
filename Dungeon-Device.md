@@ -17,7 +17,7 @@ The mod focusses on late game gear progression, which is why the dungeon device 
 
 Interacting with the block will open the dungeon device screen in which its features and useful information can be accessed.
 
-![alt](https://cdn.discordapp.com/attachments/1493256318449090734/1493259483965554708/dungeon_device_screen.png?ex=69de51c4&is=69dd0044&hm=8db8f3477df72cbec9333b997a59eb2d10449971a14fcd38f94459d4f5d62d06&)
+<img src="https://cdn.discordapp.com/attachments/1493256318449090734/1493259483965554708/dungeon_device_screen.png?ex=69de51c4&is=69dd0044&hm=8db8f3477df72cbec9333b997a59eb2d10449971a14fcd38f94459d4f5d62d06&" alt="Dungeon Device Screen" width="600">  
 
 ### "Open" Button
 
