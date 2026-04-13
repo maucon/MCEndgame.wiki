@@ -93,3 +93,4 @@ This dungeon type gets rerolled upon completing a dungeon.
 Dungeons are genereated using pre-built rooms that are chained after each other.
 
 The layout is mostly linear but has at least two junctions, where a wither skull indicates a short dead end containing a mini boss.
+The last boss is in an arena at the end of the dungeon.
