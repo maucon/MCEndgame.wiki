@@ -4,43 +4,35 @@ Using this block you can open portals to increasingly difficult dungeons with to
 ---
 ## Obtaining the Dungeon Device
 
-The crafting recipe requires 1x Nether Star, 4x Netherite Ingot and 4x Obsidian.
+The crafting recipe requires 1x Nether Star, 4x Netherite Ingot and 4x Obsidian.<br>
 It is unlocked once the player aquires a nether star.
+
 ![alt](https://cdn.discordapp.com/attachments/1493256318449090734/1493256436434604092/dungeon_device_recipe.png?ex=69de4eed&is=69dcfd6d&hm=66ab15ab6a8a60d22aeb7a16b2f0ddfd12f99de6e1cd2a79b6321fe9a3a51acb&)
+
 The mod focusses on late game gear progression, which is why the dungeon device is gated behind killing the wither and obtaining netherite.
 
 ---
 
-## What you see at a glance
+## Using the Dungeon Device
 
-- **Your dungeon level** — Shown near the top (“Level: …”). This is your **account-style progression** for dungeons; higher levels generally mean tougher content and better rewards over time.
-- **Progress toward the next level** — A small **progress bar** fills as you clear dungeons. Hover it to see **how many steps you have out of the total needed** for the next level-up (for example “Progress: 1/3”).
-- **Enemy and boss scaling** — Use the **>** button on the right to open a side panel. It lists **Enemy Attributes** and **Boss Attributes** for **your current dungeon level**: rough modifiers so you know what to expect (stronger enemies, scarier bosses, and so on). Press **<** to hide the panel again.
+Interacting with the block will open the dungeon device screen in which its features and useful information can be accessed.
 
----
+![alt](https://cdn.discordapp.com/attachments/1493256318449090734/1493259483965554708/dungeon_device_screen.png?ex=69de51c4&is=69dd0044&hm=8db8f3477df72cbec9333b997a59eb2d10449971a14fcd38f94459d4f5d62d06&)
 
-## The “Open” button
+### "Open" Button
 
-Press **Open** to **start a dungeon** from this device. The mod uses whatever is in the device’s special slots (see below) and your current level to build the run.
+Pressing it will generate a new dungeon and open 6 portals to it - interact with them to enter the dungeon.<br>
+Remaining portals to previous dungeons will get closed aswell upon creating a new one.
 
-- You usually enter through **portals** that appear near the device you used (see [Getting Started](Getting-Started.md) for the broad flow).
-- If something blocks opening a dungeon, fix that first (for example multiplayer permission or world state); the exact message depends on the situation.
+### Aspect Slots
 
----
+The 2x2 slot grid is used by aspects to modify dungeons.<br>
+Up to four aspects can be placed inside to apply their effects.
 
-## Slots on the device (aspects)
+![alt](https://cdn.discordapp.com/attachments/1493256318449090734/1493262673926946947/dungeon_device_aspects.png?ex=69de54bc&is=69dd033c&hm=9a6415855d052ccd08e0ef1baaff721856a84505c16b8e7cc3237f88a13fe419&)
 
-The Dungeon Device has **four item slots** in a small grid. These are meant for **aspects** — special items that **change the dungeon** you are about to generate.
-
-Examples of what aspects can do (each item explains itself in its tooltip):
-
-- Add **extra bosses**, **elites**, or **loot goblins**
-- Change **rules** (for example stricter conditions or bonus rewards)
-- Shift **layout** or **difficulty** in a themed way
-
-You can leave some or all slots **empty** for a more “vanilla” roll. Stacking the same aspect in multiple slots often **amplifies** its effect, where the item allows it.
-
-*Tip: Read each aspect’s description before you commit — some combinations are powerful, and some aspects exclude others.*
+When creating a dungeon up to one item of each stack will be consumed.<br>
+Aspects will not be removed if they are blocked by another aspect or there are more of one type than its limit allows.
 
 ---
 
@@ -57,22 +49,3 @@ Three icons act as **shortcuts** to screens you can also open with chat commands
 These are optional; you do not have to use them to start a run.
 
 ---
-
-## How this fits the mod
-
-- The Dungeon Device is **not** the **Crystal Forge** — that is a different block for upgrading gear with crystals.
-- For a list of chat commands, see [Commands](Commands.md). For bosses, elites, and loot goblins in more detail, see [Bosses](Bosses.md), [Elite Enemies](Elite-Enemies.md), and [Loot Goblins](Loot-Goblins.md).
-
----
-
-## Summary
-
-| Feature | Purpose |
-|--------|---------|
-| **Open** | Start a new dungeon run from this device |
-| **Level + progress** | See your dungeon tier and how close you are to the next |
-| **Attribute panel** | Preview how strong enemies and bosses are at your level |
-| **Aspect slots** | Customize the next dungeon’s rules and rewards |
-| **Totem / filter / killer** | Quick access to common tools |
-
-If anything in the UI is unclear in-game, check the **tooltips** on aspects and buttons — they are written for players, not hidden behind code names.
