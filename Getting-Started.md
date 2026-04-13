@@ -1,8 +1,35 @@
 # Installation
-tbd
+1. Install [Fabric Loader](https://fabricmc.net/use/)
+2. Download [Fabric API](https://modrinth.com/mod/fabric-api)
+3. Download MCEndgame from [Releases](https://github.com/maucon/MCEndgame-fabric/releases), [Modrinth](https://modrinth.com/mod/mcendgame/) or [CurseForge](https://www.curseforge.com/minecraft/mc-mods/mcendgame)
+4. Download all [required dependencies](#dependencies)
+5. Place all `.jar` files into your mods folder
+6. Launch the game
+> Ensure that all components are compatible for the Minecraft Version you want to use
+
 
 # Dependencies
-tbd
+| Dependency                                                                | Purpose               |
+|---------------------------------------------------------------------------|-----------------------|
+| [Fabric Loader](https://fabricmc.net/use/)                                | -              |
+| [Fabric API](https://modrinth.com/mod/fabric-api)                         | -      |
+| [Fabric Language Kotlin](https://modrinth.com/mod/fabric-language-kotlin) | Enable Kotlin |
+| [Fantasy](https://github.com/NucleoidMC/fantasy)                          | Creation of temporary dimensions        |
+| [Geckolib](https://modrinth.com/mod/geckolib)                             | Custom Entities and Animations                |
+> See used version in the project [README](https://github.com/maucon/MCEndgame-fabric/blob/master/README.md#dependencies)
 
 # Building from Source󠀁󠀰󠁿
-tbd
+If you want to build the mod yourself and potencially make modifications you can:
+
+1. Clone the repository:
+```bash
+git clone https://github.com/maucon/MCEndgame-fabric.git
+```
+2. Build the mod:
+```bash
+cd MCEndgame-fabric
+./gradlew build
+```
+
+The built mod `.jar` will be in `build/libs/`.
+> Note: Building requires a valid GitHub PAT with the `read:packages` permission. You need to set `MAUCONFRAMEWORK_REPO_KEY` as an environment variable or directly update the [build.gradle](https://github.com/maucon/MCEndgame-fabric/blob/master/build.gradle).
