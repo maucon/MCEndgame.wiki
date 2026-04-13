@@ -1,10 +1,13 @@
-The **Dungeon Device** is the block you use to **open a dungeon run**, **see how hard the next run will be**, and **tune** that run with optional items. Think of it as your control panel before you step through into the dungeon dimension.
+The **Dungeon Device** is the entry point to interact with the mod.
+Using this block you can open portals to increasingly difficult dungeons with tons of enemies, bosses and special encounters.
 
 ---
+## Obtaining the Dungeon Device
 
-## Opening the screen
+The crafting recipe requires 1x Nether Star, 4x Netherite Ingot and 4x Obsidian.
+It is unlocked once the player aquires a nether star.
 
-Place a **Dungeon Device** in the world and **use** it (right-click) like a chest or crafting table. You get a single screen with your inventory, a few special slots, and several buttons.
+The mod focusses on late game gear progression, which is why the dungeon device is gated behind killing the wither and obtaining netherite.
 
 ---
 
