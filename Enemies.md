@@ -4,66 +4,54 @@ While bosses are enemies they are described in detail [here](https://github.com/
 
 ---
 
-## List of Enemies
+## Types and Weights
+
+| Entity | Ranged | Nether | Stronghold |
+|--------|-------|-------|-------|
+| **Zombie** | X | 30 | 45 |
+| **Husk** | X | 25 | 18 |
+| **Skeleton** | ✓ | 15 | 15 |
+| **Skeleton** | X | 20 | 18 |
+| **Stray** | ✓ | - | 8 |
+| **Bogged** | ✓ | 8 | 8 |
+| **Parched** | ✓ | 15 | 8 |
+| **Wither Skeleton** | X | 5 | 3 |
 
 ---
 
 ## Difficulty and scaling
 
-**Dungeon level** is the big dial. Higher levels mean:
+All Enemies are scaled by the dungeon level.
 
-- **Harder hits** — Regular enemies scale up offensive pressure so fights stay dangerous as your account progresses.
-- **Extra defenses** — At **higher** tiers, enemies can pick up tricks like **ward** and other protections (the **Dungeon Device** preview lists **Enemy Attributes** so you can read what to expect before you enter).
-- **Buffs** — Many mobs spawn with **potion-style bonuses**—things like **Strength**, **Resistance**, **Speed**, and sometimes **Fire Resistance**. Ranged or sneaky archetypes can also roll effects such as **Invisibility**, so always stay alert.
+Enemies in higher levels have higher chances to wear better equipment.<br>
+This means they are for example more likely to wear diamond and netherite armor.<br>
+It also means that the random rolled attributes on the equipment are better on average.
 
-The exact numbers are less important than the idea: **the same mob family feels much scarier in a high-level dungeon** than in a low one.
+Enemies are also scaled using status effects.<br>
+Higher levels result in more effects and higher amplifiers.
 
----
+The highest scaling impact lies in the generic attributes that enemies gain based on the dungeon level.<br>
+These can be seen in the right panel of the dungeon device and add attributes like attack damage.
 
-## Special enemy types (not bosses)
-
-Most foes are “normal” dungeon spawns, but the mod layers in rare modifiers:
-
-| Type | In short | Details |
-|------|-----------|---------|
-| **Elite** | A tougher, larger foe with a **Raid Omen** vibe and a **bonus aspect drop** on death | [Elite Enemies](Elite-Enemies.md) |
-| **Loot Goblin** | A rare spawn that carries **flashy gear** (including armor trims) and is built to **drop its equipment** | [Loot Goblins](Loot-Goblins.md) |
-
-These can **stack**—you might meet an enemy who is **both** elite and a loot goblin. That is rare, but memorable.
+Some aspects can be used to further scale the difficulty in exchange for more rewards.
 
 ---
 
-## Aspects and world quirks
+## Special Enemies
 
-**Aspects** you slot into the [Dungeon Device](Dungeon-Device.md) can add **more enemies**, **more elites**, **more loot goblins**, or change pacing (for example extra encounters). Read each aspect’s tooltip before you commit.
+Loot goblins and elites can both be randomly encountered in dungeons and there are aspects that guarantee them.
 
-On **Nether-themed** maps, many enemies also get **fire resistance** so lava and flames do not trivialize the run.
 
----
+### Loot Goblins
 
-## Loot and dying
-
-- **Drops** — Dungeon enemies do **not** use the usual overworld loot tables. When something dies, **gear and items** come from the mod’s rules: rarity, **magic find**, and special tags (for example **uniques** behave differently from plain gear). Your **dungeon filter** still helps you ignore junk; see [Commands](Commands.md).
-- **Learning from deaths** — If you wipe, use **Latest Killer** (`/killer`) to see what effects and equipment your killer had—handy for the next attempt.
+Loot goblins are the same as normal enemies but are guaranteed to drop their equipment.<br>
+They can be identified by their armor trims.
 
 ---
 
-## Quick mindset tips
+### Elites
 
-1. **Read the device preview** — Enemy and boss scaling summaries exist so you are not blind-going in.  
-2. **Prioritize threats** — Elites, invis archers, and loot goblins deserve focus fire.  
-3. **Tune the run** — Aspects are optional; if a modifier sounds brutal, leave it out until you are ready.
+Elites are stronger and larger enemies with red skull particles.<br>
+They are guaranteed to drop an aspect item.
 
 ---
-
-## Summary
-
-| Topic | Takeaway |
-|--------|-----------|
-| **Who** | Vanilla mob **families**, mod **stats** and **gear** |
-| **Difficulty** | Scales with **dungeon level**; buffs and extra defenses at high tiers |
-| **Standouts** | **Elites** and **Loot Goblins** add spikes of danger and reward |
-| **Loot** | Mod **drop rules**, not vanilla tables; use **filter** and **magic find** |
-| **Context** | Part of the broader loop in [Dungeons](Dungeons.md) |
-
-For the big picture of a run, start with [Dungeons](Dungeons.md); for bosses specifically, [Bosses](Bosses.md).
