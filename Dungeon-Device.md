@@ -5,8 +5,12 @@ Using this block the player can open portals to increasingly difficult [dungeons
 ---
 ## Obtaining the Dungeon Device
 
-The crafting recipe requires 1x Nether Star, 4x Netherite Ingot and 4x Obsidian.<br>
-The recipe unlocks once the player acquires a nether star.
+The recipe requires:
+- 1× Nether Star
+- 4× Netherite Ingot
+- 4× Obsidian
+
+The recipe unlocks once the player acquires a Nether Star.
 
 ![alt](https://cdn.discordapp.com/attachments/1493256318449090734/1493256436434604092/dungeon_device_recipe.png?ex=69de4eed&is=69dcfd6d&hm=66ab15ab6a8a60d22aeb7a16b2f0ddfd12f99de6e1cd2a79b6321fe9a3a51acb&)
 
