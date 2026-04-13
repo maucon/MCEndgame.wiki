@@ -49,8 +49,6 @@ Loot goblins and elites can both be randomly encountered in dungeons and there a
 Loot goblins are the same as normal enemies but are guaranteed to drop their equipment.<br>
 They can be identified by their armor trims.
 
----
-
 ### Elites
 
 Elites are stronger and larger enemies with red skull particles.<br>
