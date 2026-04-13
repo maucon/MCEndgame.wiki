@@ -1,6 +1,6 @@
 This page lists every **chat command** registered by MCEndgame and what it does. Commands run on the **logical server**.
 
-# Table of Content
+## Table of Contents
 | Command          | Who can use it | Purpose                                          |
 |------------------|----------------|--------------------------------------------------|
 | `/dungeonfilter` | Everyone       | Configure dungeon loot pickup filter             |
