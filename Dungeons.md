@@ -6,7 +6,7 @@ Most of the gameplay loop takes place inside dungeons, where players fight [enem
 ## Entering Dungeons
 
 Entering a dungeon requires a [dungeon device](https://github.com/maucon/MCEndgame-fabric/wiki/Dungeon-Device).<br>
-After placing the device, interact with it and press the Open button to generate a new dungeon. This creates six portals leading to that dungeon.
+After placing the device, interact with it and press the "Open" button to generate a new dungeon. This creates six portals leading to that dungeon.
 
 Interact with a portal to enter.<br>
 - each portal can only be used once
