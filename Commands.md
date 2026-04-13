@@ -49,7 +49,7 @@ The interface is organized into rows based on totem type, from bottom to top:
 
 ## `/giveunique` *(Moderator)*
 
-Gives you a **unique** item (an item that supports custom attribute rolls).
+Gives you a **unique** item.
 
 | Usage                                | Effect                                                                                                                                            |
 |--------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -57,6 +57,17 @@ Gives you a **unique** item (an item that supports custom attribute rolls).
 | `/giveunique <unique-item> <rolls…>` | Gives one stack using **explicit** roll values. `<rolls…>` is a **greedy string** of numbers separated by **spaces** (each parsed as a `double`). |
 
 The `<unique-item>` argument is tab-completed from valid unique items.
+
+### Example usage:
+Create a max-rolled twinfire:
+```bash
+/giveunique twinfire 10 0.5 -1
+```
+Create a twinfire with impossible rolls:
+```bash
+/giveunique twinfire 10 0.5 -1
+```
+>
 
 ---
 
