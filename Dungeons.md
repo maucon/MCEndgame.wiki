@@ -17,7 +17,7 @@ Each portal can only be used once and will close afterwards.
 
 ## Leaving Dungeons
 
-Dungeons can be exited via a portal at its entrance or portals that generate in boss rooms after defeating the boss.
+Dungeons can be exited via a portal at its entrance or portals that generate in boss rooms after defeating the [boss](https://github.com/maucon/MCEndgame-fabric/wiki/Bosses).
 
 Dying inside a dungeon will cause the player to respawn at the dungeon device.
 
