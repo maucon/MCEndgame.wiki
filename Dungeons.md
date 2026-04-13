@@ -20,7 +20,7 @@ Interact with a portal to enter.<br>
 
 Dungeons can be exited in the following ways:
 - via the portal at its entrance 
-- via portals that appear in boss rooms after defeating the [boss](https://github.com/maucon/MCEndgame-fabric/wiki/Bosses).
+- via portals that appear in boss rooms after defeating the [boss](https://github.com/maucon/MCEndgame-fabric/wiki/Bosses)
 
 ### Death & Rejoining
 Dying inside a dungeon respawn the player at the dungeon device.
