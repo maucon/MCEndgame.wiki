@@ -56,6 +56,6 @@ The three icons on the left open useful screens that can also be accessed via ch
 On the right side is a tabbed panel that displays modifiers affecting the dungeon.<br>
 These scale with the players dungeon level.
 
-Enemy attributes apply to all enemies inside dungeons - including bosses.<br>
+Enemy [attributes](https://github.com/maucon/MCEndgame-fabric/wiki/Custom-Attributes) apply to all enemies inside dungeons - including bosses.<br>
 Boss attributes apply only to the mini bosses in the dead end boss arenas.
 
