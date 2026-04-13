@@ -12,7 +12,6 @@
 * [Dungeons](https://github.com/maucon/MCEndgame-fabric/wiki/Dungeons)
 * [Enemies](https://github.com/maucon/MCEndgame-fabric/wiki/Enemies)
 * [Bosses](https://github.com/maucon/MCEndgame-fabric/wiki/Bosses)
-* [Totem Encounter](https://github.com/maucon/MCEndgame-fabric/wiki/Totem-Encounter)
 
 ***
 
