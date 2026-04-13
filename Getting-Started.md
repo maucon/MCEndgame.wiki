@@ -1,7 +1,8 @@
 # Installation
-yes
+tbd
 
 # Dependencies
-no
+tbd
 
 # Building from Source󠀁󠀰󠁿
+tbd
