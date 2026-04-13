@@ -32,7 +32,7 @@ Leaving the game while inside a dungeon will also return the player to the Dunge
 ## Dungeon Level
 
 A players dungeon level determines dungeon difficulty and rewards.<br>
-Dungeon level scales:
+The dungeon level scales:
 - equipment
 - equipment attributes
 - status effects
