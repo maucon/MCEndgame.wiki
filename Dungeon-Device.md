@@ -41,7 +41,7 @@ Aspects will not be removed if they are blocked by another aspect or there are m
 
 ### Command Shortcuts
 
-The three icons on the left open useful screens that can also be accessed via chat commands:
+The three icons on the left open useful screens that can also be accessed via chat [commands](https://github.com/maucon/MCEndgame-fabric/wiki/Commands):
 
 | Button | Command | Functionality |
 |--------|---------|----------------|
