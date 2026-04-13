@@ -5,7 +5,7 @@ The bigger part of the gameplay loop takes place in dungeons, where you fight mo
 
 ## Entering Dungeons
 
-To enter dungeons you have to obtain a dugneon device which can be crafted using a nether star, four netherite ingots and four obsidian.<br>
+To enter dungeons you have to obtain a dungeon device which can be crafted using a nether star, four netherite ingots and four obsidian.<br>
 A placed dungeon device lets you open six portals to a newly generated dungeon by interacting with it and pressing the "Open" button.
 
 Interact with those portals to get teleported into the dungeon.<br>
@@ -38,6 +38,25 @@ Dying inside a dungeon will remove a level and set the progress to zero.
 
 Some aspects can cause a dungeon to be higher level or grant increased progress on completion.
 
+Operators can use the /dungeonlevel command to set a players dungeon level.
+
+---
+
+## Enemies
+
+Dungeons contain a large amount of enemies wearing equipment scaled by the dungeon level.
+
+By default each dungeon contains three bosses which are spread evenly across the dungeon.
+
+"Loot Goblins" are normal enemies that are guaranteed to drop all equipment and spawn randomly.<br>
+They can be identified by their armor trims.
+
+"Elites" are stronger enemies that drop aspect items.<br>
+They can be identified by their increased size and red skull particles.
+
+Totems are encounters that can randomly be generated in dungeons.<br>
+Activating it will spawn a group of enemies and killing them will reward a totem item.
+
 ---
 
 ## Aspects
@@ -53,5 +72,17 @@ Aspects can, among other things, increase the amount of enemies, make enemies st
 
 ---
 
-## Layout
+## Dungeon Type
 
+Dungeon types determine the dungeons structure (nether or stronghold) and define the monster variety.
+
+Each player has a current dungeon type that is used for dungeons opened by it.<br>
+This dungeon type gets rerolled upon completing a dungeon.
+
+## Dungeon Layout
+
+Dungeons are genereated using prebuilt rooms that are chained after each other.
+
+The Layout is linear with at least two junctions.<br>
+At junctions a wither skull indicates the direction leading to a mini boss in a dead end.<br>
+At the end of the dungeon is another mini boss aswell.
