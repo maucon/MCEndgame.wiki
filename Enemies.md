@@ -34,10 +34,14 @@ They can also be guaranteed by aspects.
 Loot goblins are the same as normal enemies but are guaranteed to drop their equipment.<br>
 They can be identified by their armor trims.
 
+<img src="https://cdn.discordapp.com/attachments/1493256318449090734/1493310755758542949/loot_goblin.png?ex=69de8184&is=69dd3004&hm=66ec13ffaecf3ebf8ba0e187bac3d4024a3a6b23b8d35c802692e6398722411d&" alt="Loot Goblin" width="200"> 
+
 ### Elites
 
 Elites are stronger and larger enemies with red skull particles.<br>
 They are guaranteed to drop an aspect item.
+
+<img src="https://cdn.discordapp.com/attachments/1493256318449090734/1493310756014391486/elite.png?ex=69de8184&is=69dd3004&hm=54ea530b5f8ecf82b2f54294510ef9ce4416658924bf509a21bfaeca9329c96a&" alt="Elite" width="200"> 
 
 ---
 
