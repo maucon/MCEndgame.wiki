@@ -1,13 +1,18 @@
-This page lists every **chat command** registered by MCEndgame and what it does. Commands run on the **logical server** (single-player included).
+This page lists every **chat command** registered by MCEndgame and what it does. Commands run on the **logical server**.
 
-**Permission note:** Commands marked *Moderator* use Minecraft’s moderator permission check (`DefaultPermissions.MODERATORS`). On a dedicated server that usually means players who are *
-*opped** at a sufficient level or granted that permission through your permission plugin.
+> **Permission note:** Commands marked *Moderator* use Minecraft’s moderator permission check (`DefaultPermissions.MODERATORS`). On a dedicated server that usually means players who are **opped** at a sufficient level or granted that permission through your permission plugin.
 
 ---
 
 ## `/dungeonfilter`
 
-Opens the **dungeon item filter** screen so you can choose which item types are **not** auto-picked up while you are inside a dungeon.
+The `dungeonfilter` command opens a chest-like interface where you can choose item types you don’t want to automatically pick up while inside a dungeon.
+To add an item to the filter, open the UI and click the item in your inventory while the menu is open. This will mark it so the item type is not picked up automatically.
+To remove an item type from the blacklist, click it directly inside the dungeonfilter interface again.
+
+![Dungeonfilter UI](https://cdn.discordapp.com/attachments/1493256318449090734/1493262483140640798/D7269E10-1EB4-4FDA-9E62-4F53FE264013.png?ex=69de548f&is=69dd030f&hm=842b335774ab184255c098c5220845a05dca193ad6b66fef2910710408381e35)
+
+> “Item type” refers to the base item category, ignoring any attributes such as enchantments, durability, or other modifiers. For example, if you click an enchanted iron chestplate, the filter will add iron chestplates as a whole, meaning all iron chestplates, regardless of enchantments or attributes, will be excluded from being picked up automatically.
 
 ---
 
