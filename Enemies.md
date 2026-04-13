@@ -35,6 +35,8 @@ These can be seen in the right panel of the dungeon device and add attributes li
 
 Some aspects can be used to further scale the difficulty in exchange for more rewards.
 
+<img src="https://raw.githubusercontent.com/maucon/MCEndgame-fabric/refs/heads/master/assets/images/difficulty.png" alt="MCEndgame Banner" width="400"> 
+
 ---
 
 ## Special Enemies
