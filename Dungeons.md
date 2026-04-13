@@ -25,7 +25,7 @@ Dungeons can be exited in the following ways:
 ### Death & Rejoining
 Dying inside a dungeon respawn the player at the dungeon device.
 
-Leaving the game while inside a dungeon will also return the player to the Dungeon Device upon rejoining
+Leaving the game while inside a dungeon will also return the player to the Dungeon Device upon rejoining.
 
 ---
 
