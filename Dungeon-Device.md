@@ -1,5 +1,5 @@
 The **Dungeon Device** is the entry point to interact with the mod.
-Using this block you can open portals to increasingly difficult [dungeons](https://github.com/maucon/MCEndgame-fabric/wiki/Dungeons) with tons of enemies, bosses and special encounters.
+Using this block you can open portals to increasingly difficult [dungeons](https://github.com/maucon/MCEndgame-fabric/wiki/Dungeons) with tons of [enemies](https://github.com/maucon/MCEndgame-fabric/wiki/Enemies), bosses and special encounters.
 
 ---
 ## Obtaining the Dungeon Device
