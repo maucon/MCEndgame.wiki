@@ -88,4 +88,4 @@ This dungeon type gets rerolled upon completing a dungeon.
 Dungeons are genereated using prebuilt rooms that are chained after each other.
 
 The layout is linear with at least two junctions.<br>
-At junctions a wither skull indicates the direction leading to a mini boss in a dead end.
+At junctions a wither skull indicates the direction leading to a dead end containing a mini boss.
