@@ -1,5 +1,15 @@
 This page lists every **chat command** registered by MCEndgame and what it does. Commands run on the **logical server**.
 
+# Table of Content
+| Command          | Who can use it | Purpose                                          |
+|------------------|----------------|--------------------------------------------------|
+| `/dungeonfilter` | Everyone       | Configure dungeon loot pickup filter             |
+| `/killer`        | Everyone       | View latest killer info (self or another player) |
+| `/totems`        | Everyone       | Manage dungeon totems                            |
+| `/giveunique`    | Moderator      | Spawn unique items with optional custom rolls    |
+| `/givetotem`     | Moderator      | Spawn totems with optional tier                  |
+| `/dungeonlevel`  | Moderator      | Set players’ dungeon level and progress          |
+
 > **Permission note:** Commands marked *Moderator* use Minecraft’s moderator permission check (`DefaultPermissions.MODERATORS`). On a dedicated server that usually means players who are **opped** at a sufficient level or granted that permission through your permission plugin.
 
 ---
@@ -67,20 +77,25 @@ Create a twinfire with impossible rolls:
 ```bash
 /giveunique twinfire 10 0.5 -1
 ```
->
 
 ---
 
 ## `/givetotem` *(Moderator)*
 
-Gives you a **totem** item stack.
+Gives you a **totem** item.
 
 | Usage                            | Effect                                                                                     |
 |----------------------------------|--------------------------------------------------------------------------------------------|
 | `/givetotem <totem-item>`        | Gives the totem at **tier 0**.                                                             |
 | `/givetotem <totem-item> <tier>` | Gives the totem at the given **tier** (integer ≥ 0, and not above that totem’s `maxTier`). |
 
-If the tier is too high for that totem, you get an error message and no item.
+The `<totem-item>` argument is tab-completed from valid totems. If the tier is too high for that totem, you get an error message and no item.
+
+### Example usage:
+Create a tier 2 "Totem of Bastion":
+```bash
+/givetotem totem_of_bastion 2
+```
 
 ---
 
@@ -96,17 +111,12 @@ internal threshold is 3 per level).
 
 `<players>` is a standard Minecraft **player selector** (e.g. one name or `@a`). Success is confirmed in chat; if no player matches, you get *No player found!*
 
----
-
-## Summary
-
-| Command          | Who can use it | Purpose                                          |
-|------------------|----------------|--------------------------------------------------|
-| `/dungeonfilter` | Everyone       | Configure dungeon loot pickup filter             |
-| `/killer`        | Everyone       | View latest killer info (self or another player) |
-| `/totems`        | Everyone       | Manage dungeon totems                            |
-| `/giveunique`    | Moderator      | Spawn unique items with optional custom rolls    |
-| `/givetotem`     | Moderator      | Spawn totems with optional tier                  |
-| `/dungeonlevel`  | Moderator      | Set players’ dungeon level and progress          |
-
-There are no other MCEndgame-registered root commands beyond these (see `CommandManager.literal` usages in the mod sources).
+### Example usage:
+Set everyones dungeon level back to level 1:
+```bash
+/dungeonlevel @a 1
+```
+Set your dungeon level to 100 with 2/3 progress
+```bash
+/dungeonlevel @s 100 2
+```
