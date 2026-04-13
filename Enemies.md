@@ -19,7 +19,7 @@ While bosses are enemies they are described in detail [here](https://github.com/
 
 ---
 
-## Difficulty and scaling
+## Difficulty and Scaling
 
 All Enemies are scaled by the dungeon level.
 
