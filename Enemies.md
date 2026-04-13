@@ -31,7 +31,7 @@ Enemies are also scaled using status effects.<br>
 Higher levels result in more effects and higher amplifiers.
 
 The highest scaling impact lies in the generic attributes that enemies gain based on the dungeon level.<br>
-These can be seen in the right panel of the dungeon device and add attributes like attack damage.
+These can be seen in the right panel of the [dungeon device](https://github.com/maucon/MCEndgame-fabric/wiki/Dungeon-Device) and add attributes like attack damage.
 
 Some aspects can be used to further scale the difficulty in exchange for more rewards.
 
