@@ -41,8 +41,8 @@ Some aspects can be used to further scale the difficulty in exchange for more re
 
 ## Special Enemies
 
-Loot goblins and elites can both be randomly encountered in dungeons and there are aspects that guarantee them.
-
+Loot goblins and elites can both be randomly encountered in dungeons.<br>
+They can also be guaranteed by aspects.
 
 ### Loot Goblins
 
