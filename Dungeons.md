@@ -5,7 +5,7 @@ The bigger part of the gameplay loop takes place in dungeons, where you fight mo
 
 ## Entering Dungeons
 
-To enter dungeons you have to obtain a dungeon device which can be crafted using a nether star, four netherite ingots and four obsidian.<br>
+To enter dungeons you have to obtain a [dungeon device](https://github.com/maucon/MCEndgame-fabric/wiki/Dungeon-Device) which can be crafted using a nether star, four netherite ingots and four obsidian.<br>
 A placed dungeon device lets you open six portals to a newly generated dungeon by interacting with it and pressing the "Open" button.
 
 Interact with those portals to get teleported into the dungeon.<br>
