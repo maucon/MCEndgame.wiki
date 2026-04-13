@@ -4,11 +4,7 @@ While bosses are enemies they are described in detail [here](https://github.com/
 
 ---
 
-## What you will see
-
-- **Theme matters** — A **stronghold-style** run and a **Nether-style** run pull from different **enemy mixes** (more skeletons here, more zombies there, and so on). You still recognize the mob, but the combination changes run to run.
-- **Layout** — Enemies appear in **rooms and corridors** as you explore. Some areas can feel busier than others depending on your **aspects** and how the map rolled.
-- **Looks** — Ordinary mobs often wear **dungeon gear**: weapons, armor, and **custom attributes** (damage types, defensive perks, odd modifiers). A few spawns are visually obvious specials—see below.
+## List of Enemies
 
 ---
 
