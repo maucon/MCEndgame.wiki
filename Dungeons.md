@@ -1,6 +1,5 @@
-**Dungeons** are separate adventure spaces MCEndgame generates for you: themed maps, crowds of enemies, special loot, and **boss fights**. They are the main place you use the mod’s gear, **totems**, and **aspects**.
-
-This page is a broad overview. Details live on the linked pages.
+**Dungeons** are procedurally generated structures inherent to dedicated dimension and therefore detached from the normal worlds.<br>
+The bigger part of the gameplay loop takes place in dungeons, where you fight monsters and gather loot - mainly in form of equipment.
 
 ---
 
