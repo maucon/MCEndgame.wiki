@@ -1,4 +1,4 @@
-# Installation
+#ä Installation
 1. Install [Fabric Loader](https://fabricmc.net/use/)
 2. Download [Fabric API](https://modrinth.com/mod/fabric-api)
 3. Download MCEndgame from [Releases](https://github.com/maucon/MCEndgame-fabric/releases), [Modrinth](https://modrinth.com/mod/mcendgame/) or [CurseForge](https://www.curseforge.com/minecraft/mc-mods/mcendgame)
@@ -7,8 +7,9 @@
 6. Launch the game
 > Ensure that all components are compatible for the Minecraft Version you want to use
 
+***
 
-# Dependencies
+## Dependencies
 | Dependency                                                                | Purpose               |
 |---------------------------------------------------------------------------|-----------------------|
 | [Fabric Loader](https://fabricmc.net/use/)                                | -              |
@@ -18,7 +19,9 @@
 | [Geckolib](https://modrinth.com/mod/geckolib)                             | Custom Entities and Animations                |
 > See used version in the project [README](https://github.com/maucon/MCEndgame-fabric/blob/master/README.md#dependencies)
 
-# Building from Source󠀁󠀰󠁿
+***
+
+## Building from Source󠀁󠀰󠁿
 If you want to build the mod yourself and potencially make modifications you can:
 
 1. Clone the repository:
