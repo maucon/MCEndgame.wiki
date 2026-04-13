@@ -35,6 +35,15 @@ You can hover over the equipment and status effects to see more details.
 ## `/totems`
 
 Opens the **totem** management screen for your equipped dungeon totems.
+From here, you can add or remove totems in your current loadout.
+You can only modify your totem loadout while not currently inside a dungeon.
+
+<img src="https://cdn.discordapp.com/attachments/1493256318449090734/1493272943646736465/0BF452EC-B18A-4A6D-BBF5-3DC53A1824B6.png?ex=69de5e4d&is=69dd0ccd&hm=1b3badaccf640eb0a868da2ac19e4086a5034a2187d13a9d2b4aa6b7d533527c" alt="Totem Screen" width="400">
+
+The interface is organized into rows based on totem type, from bottom to top:
+- Row 1: Basic
+- Row 2: Effect
+- Row 3: Ultimate
 
 ---
 
