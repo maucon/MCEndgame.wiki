@@ -35,4 +35,4 @@ cd MCEndgame-fabric
 ```
 
 The built mod `.jar` will be in `build/libs/`.
-> Note: Building requires a valid GitHub PAT with the `read:packages` permission. You need to set `MAUCONFRAMEWORK_REPO_KEY` as an environment variable or directly update the [build.gradle](https://github.com/maucon/MCEndgame-fabric/blob/master/build.gradle).
+> Note: Building the project requires a valid GitHub token with `read:packages` permission, provided via the `GITHUB_PACKAGES_TOKEN` environment variable, along with your GitHub username set in `GITHUB_PACKAGES_NAME`; or directly update the [build.gradle](https://github.com/maucon/MCEndgame-fabric/blob/master/build.gradle).
