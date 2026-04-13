@@ -25,7 +25,7 @@ All Enemies are scaled by the dungeon level.
 
 Enemies in higher levels have higher chances to wear better equipment.<br>
 This means they are for example more likely to wear diamond and netherite armor.<br>
-It also means that the random rolled attributes on the equipment are better on average.
+It also means that the random rolled [attributes](https://github.com/maucon/MCEndgame-fabric/wiki/Custom-Attributes) on the equipment are better on average.
 
 Enemies are also scaled using status effects.<br>
 Higher levels result in more effects and higher amplifiers.
