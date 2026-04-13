@@ -6,7 +6,7 @@ Using this block you can open portals to increasingly difficult dungeons with to
 
 The crafting recipe requires 1x Nether Star, 4x Netherite Ingot and 4x Obsidian.
 It is unlocked once the player aquires a nether star.
-
+![alt](https://cdn.discordapp.com/attachments/1493256318449090734/1493256436434604092/dungeon_device_recipe.png?ex=69de4eed&is=69dcfd6d&hm=66ab15ab6a8a60d22aeb7a16b2f0ddfd12f99de6e1cd2a79b6321fe9a3a51acb&)
 The mod focusses on late game gear progression, which is why the dungeon device is gated behind killing the wither and obtaining netherite.
 
 ---
