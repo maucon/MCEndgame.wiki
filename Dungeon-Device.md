@@ -26,16 +26,20 @@ Interacting with the block opens the dungeon device screen, where the player can
 
 ### "Open" Button
 
-Pressing this button generates a new dungeon and opens six portals leading to it. Interact with a portal to enter.<br>
-Any remaining portals to previous dungeons will close when a new one is created.
+Generate a new dungeon and open six portals leading to it. Interact with any portal to enter.<br>
+When a new dungeon is created, all previously opened portals are closed.
 
 ---
 
 ### Aspect Slots
 
 The 2x2 slot grid allows players to place aspects that modify dungeons.<br>
-Up to four aspects can be placed inside to apply their effects.<br>
-For example, aspects can increase the number of enemies, improve loot or force special encounters.
+Up to four aspects can be placed inside to apply their effects:
+
+Possible effects include:
+- increased enemy density
+- improved equipment drop rate
+- special encounters
 
 ![alt](https://cdn.discordapp.com/attachments/1493256318449090734/1493262673926946947/dungeon_device_aspects.png?ex=69de54bc&is=69dd033c&hm=9a6415855d052ccd08e0ef1baaff721856a84505c16b8e7cc3237f88a13fe419&)
 
