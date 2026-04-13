@@ -1,6 +1,6 @@
-**Dungeon enemies** are the monsters you fight in **MCEndgame dungeons**—the regular foes between you and the **bosses**. They use vanilla-style mobs (zombies, skeletons, strays, husks, and similar) that the mod **re-stats**, **gears up**, and sometimes **buffs** so they match your **dungeon level** and the **theme** of the map.
+**Dungeon enemies** are the monsters you fight in dungeons. They are vanilla mobs (zombies, skeletons, strays, husks, and similar) that are equipped with strong gear, buffed by status effects and affected by additional modifiers.
 
-Bosses are a separate category; see [Bosses](Bosses.md). This page is about everything else.
+While bosses are enemies they are described in detail [here](Bosses.md)
 
 ---
 
