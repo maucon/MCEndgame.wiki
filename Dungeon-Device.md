@@ -29,7 +29,7 @@ Remaining portals to previous dungeons will get closed aswell upon creating a ne
 ### Aspect Slots
 
 The 2x2 slot grid is used by aspects to modify dungeons.<br>
-Up to four aspects can be placed inside to apply their effects.
+Up to four aspects can be placed inside to apply their effects.<br>
 These can for example increase the number of enemies, grant better loot or force special encounters.
 
 ![alt](https://cdn.discordapp.com/attachments/1493256318449090734/1493262673926946947/dungeon_device_aspects.png?ex=69de54bc&is=69dd033c&hm=9a6415855d052ccd08e0ef1baaff721856a84505c16b8e7cc3237f88a13fe419&)
