@@ -73,7 +73,7 @@ When opening a dungeon one item from each stack will be removed.<br>
 Aspects that are not applicable due to being blocked by another aspect or exceeding its limit will not be consumed.
 
 Some of the things aspects can do are:
-- increase the amount of enemies
+- increase the number of enemies
 - grant more loot in exchange for stronger enemies
 - force special encounters
 
