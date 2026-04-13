@@ -53,3 +53,13 @@ They can be identified by their armor trims.
 
 Elites are stronger and larger enemies with red skull particles.<br>
 They are guaranteed to drop an aspect item.
+
+---
+
+## Totem Encounter
+
+Totem statues can sometimes be randomly encountered in dungeons.<br>
+They can also be guaranteed by an aspect.
+
+Activating a totem encounter spawns a group of monsters matching the dungeon level.<br>
+Deafeating all spawned monsters completes the encounter and rewards a totem item.
