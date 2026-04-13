@@ -1,5 +1,5 @@
 **Dungeons** are procedurally generated structures inherent to dedicated dimensions and therefore detached from the normal worlds.<br>
-The bigger part of the gameplay loop takes place in dungeons, where you fight monsters and gather loot - mainly in form of equipment.
+The bigger part of the gameplay loop takes place in dungeons, where you fight [enemies](https://github.com/maucon/MCEndgame-fabric/wiki/Enemies) and gather loot - mainly in form of equipment.
 
 ---
 
