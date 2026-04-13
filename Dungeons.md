@@ -9,7 +9,17 @@ To enter dungeons you have to obtain a dugneon device which can be crafted using
 A placed dungeon device lets you open six portals to a newly generated dungeon by interacting with it and pressing the "Open" button.
 
 Interact with those portals to get teleported into the dungeon.<br>
-Each portal can only be used once.
+Each portal can only be used once and will close afterwards.
+
+---
+
+## Leaving Dungeons
+
+Dungeons can be exited via a portal at its entrance or portals that generate in boss rooms after defeating the boss.
+
+Dying inside a dungeon will cause the player to respawn at the dungeon device.
+
+Players that left while inside a dungeon will also spawn at the dungeon device when joining again.
 
 ---
 
@@ -26,58 +36,22 @@ Upon reaching three progress a players level increases and the progress is set t
 
 Dying inside a dungeon will remove a level and set the progress to zero.
 
+Some aspects can cause a dungeon to be higher level or grant increased progress on completion.
+
 ---
 
 ## Aspects
 
 **Aspects** can be placed into the dungeon device before opening a dungeon to modify it.<br>
+They are a guaranteed drop from elite enemies in dungeons.<br>
 Up to four aspects can be used at a time.
 
 When opening a dungeon one item from each stack will be removed.<br>
 Aspects that are not applicable due to being blocked by another aspect or exceeding its limit will not be consumed.
 
-Aspects can, among other things, increase the amount of enemies, make enemies stronger in exchange for more loot and force special encounters.
+Aspects can, among other things, increase the amount of enemies, make enemies stronger in exchange for more loot, and force special encounters.
 
 ---
 
-## Your dungeon level (account progress)
+## Layout
 
-You have a personal **Dungeon Level** and a small **progress bar** toward the next level (shown on the Dungeon Device).
-
-- **On success** — When the run counts as **cleared for progress**, chat shows **Dungeon completed!** in gold, followed by your new **level** and **progress** (for example “Progress 1/3” toward the next level).  
-  - If this dungeon was **too easy** compared to your account level, you may see that **no progress** was granted instead (you still keep loot from the run).
-- **On death** — Dying inside a dungeon shows **You died!** and **sets your dungeon level back** by one step (down to a minimum) and **resets** your partial progress toward the next level. So risky runs matter.
-
-**Aspect of Zeal** and similar effects can grant **extra progress** when you complete a run.
-
----
-
-## Tools that help inside dungeons
-
-- **Totems** — Equip these for bonuses that apply **while you are in a dungeon**. Manage them from the device or with `/totems`.
-- **Dungeon filter** — Optional pickup blacklist so you do not vacuum junk. `/dungeonfilter`
-- **Latest killer** — After a death, review what killed you. `/killer`
-
-Commands are summarized on [Commands](Commands.md).
-
----
-
-## Leaving and losing the run
-
-- Use **exit portals** spawned in the dungeon (for example after boss kills) to leave safely.
-- Breaking the **Dungeon Device** in the overworld can tear down related portals — be careful if friends are still inside.
-
----
-
-## Summary
-
-| Topic | Player takeaway |
-|--------|------------------|
-| **Entry** | Dungeon Device → **Open** → use **portals** |
-| **Themes** | Stronghold-like or Nether-like **procedural** maps |
-| **Content** | Mobs, **elites**, **loot goblins**, **multi-boss** runs |
-| **Loot** | Mod gear, **crystals** from bosses, **aspects** from elites |
-| **Aspects** | Optional modifiers placed in the device before you go |
-| **Level** | Goes **up** on successful clears; **down** on dungeon deaths |
-
-For install and mods list, see [Getting Started](Getting-Started.md).
