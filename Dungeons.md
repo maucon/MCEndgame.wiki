@@ -11,6 +11,8 @@ A placed dungeon device lets you open six portals to a newly generated dungeon b
 Interact with those portals to get teleported into the dungeon.<br>
 Each portal can only be used once and will close afterwards.
 
+<img src="https://raw.githubusercontent.com/maucon/MCEndgame-fabric/refs/heads/master/assets/images/dungeons.png" alt="MCEndgame Banner" width="600"> 
+
 ---
 
 ## Leaving Dungeons
@@ -69,6 +71,8 @@ When opening a dungeon one item from each stack will be removed.<br>
 Aspects that are not applicable due to being blocked by another aspect or exceeding its limit will not be consumed.
 
 Aspects can, among other things, increase the amount of enemies, make enemies stronger in exchange for more loot, and force special encounters.
+
+<img src="https://raw.githubusercontent.com/maucon/MCEndgame-fabric/refs/heads/master/assets/images/aspects.png" alt="MCEndgame Banner" width="600"> 
 
 ---
 
