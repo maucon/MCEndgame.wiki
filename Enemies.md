@@ -4,21 +4,6 @@ This page does not cover [bosses](https://github.com/maucon/MCEndgame-fabric/wik
 
 ---
 
-## Types and Weights
-
-| Entity | Ranged | Nether | Stronghold |
-|--------|-------|-------|-------|
-| **Zombie** | X | 30 | 45 |
-| **Husk** | X | 25 | 18 |
-| **Skeleton** | ✓ | 15 | 15 |
-| **Skeleton** | X | 20 | 18 |
-| **Stray** | ✓ | - | 8 |
-| **Bogged** | ✓ | 8 | 8 |
-| **Parched** | ✓ | 15 | 8 |
-| **Wither Skeleton** | X | 5 | 3 |
-
----
-
 ## Difficulty and Scaling
 
 All Enemies are scaled by the dungeon level.
