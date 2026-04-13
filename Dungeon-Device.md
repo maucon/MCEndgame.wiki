@@ -24,6 +24,8 @@ Interacting with the block will open the dungeon device screen in which its feat
 Pressing it will generate a new dungeon and open 6 portals to it - interact with them to enter the dungeon.<br>
 Remaining portals to previous dungeons will get closed aswell upon creating a new one.
 
+---
+
 ### Aspect Slots
 
 The 2x2 slot grid is used by aspects to modify dungeons.<br>
@@ -36,16 +38,23 @@ Aspects will not be removed if they are blocked by another aspect or there are m
 
 ---
 
-## Quick buttons (left side)
+### Command Shortcuts
 
-Three icons act as **shortcuts** to screens you can also open with chat commands:
+The three icons on the left open useful screens that can also be accessed via chat commands:
 
-| Button | What it does |
-|--------|----------------|
-| **Dungeon Totems** | Opens your **totem** setup for dungeon runs (same idea as the `/totems` command). |
-| **Dungeon Filter** | Opens the **pickup filter** so you can ignore junk while looting in dungeons (same idea as `/dungeonfilter`). |
-| **Latest Killer** | Opens info about **who or what last killed you** — useful gear and effects to learn from deaths (same idea as `/killer`). |
-
-These are optional; you do not have to use them to start a run.
+| Button | Command | Functionality |
+|--------|---------|----------------|
+| **Dungeon Totems** | /totems | Place collected totems inside to gain their effects in dungeons. |
+| **Dungeon Filter** | /dungeonfilter | Configure a blacklist of items you don't want to pick up in dungeons. |
+| **Latest Killer** | /killer | Inspect the gear and status effects of your last killer. |
 
 ---
+
+### Dungeon Modifiers
+
+On the right side is a tabbed panel that displays modifiers affecting the dungeon.<br>
+These scale with the players dungeon level.
+
+Enemy attributes apply to all enemies inside dungeons - including bosses.<br>
+Boss attributes apply only to the mini bosses in the dead end boss arenas.
+
