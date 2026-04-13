@@ -43,8 +43,10 @@ Possible effects include:
 
 ![alt](https://cdn.discordapp.com/attachments/1493256318449090734/1493262673926946947/dungeon_device_aspects.png?ex=69de54bc&is=69dd033c&hm=9a6415855d052ccd08e0ef1baaff721856a84505c16b8e7cc3237f88a13fe419&)
 
-When creating a dungeon, up to one item from each stack is consumed.<br>
-Aspects are not removed if they are blocked by another aspect or exceed their types allowed limit.
+When a dungeon is created, up to one item from each stack is consumed.<br>
+Aspects are not removed if they are:
+- blocked by another aspect
+- exceed their types allowed limit
 
 ---
 
