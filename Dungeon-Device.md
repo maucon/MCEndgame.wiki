@@ -64,7 +64,7 @@ The three icons on the left open useful screens, which can also be accessed via 
 
 ### Dungeon Modifiers
 
-On the right side is a tabbed panel that displays modifiers affecting the dungeon.<br>
+On the right side is a tabbed panel that displays modifiers affecting enemies.<br>
 These scale with the player's dungeon level.
 
 Enemy [attributes](https://github.com/maucon/MCEndgame-fabric/wiki/Custom-Attributes) apply to all enemies in dungeons, including bosses.<br>
