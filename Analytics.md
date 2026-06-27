@@ -21,11 +21,11 @@ We use this data to:
 
 ## How to disable
  
-Open `config/mcendgame.json` and set `enableAnalytics` to `false`:
+Open `config/mcendgame.json` and set `sendAnalytics` to `false`:
  
 ```json
 {
-  "enableAnalytics": false
+  "sendAnalytics": false
 }
 ```
  
