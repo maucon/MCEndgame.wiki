@@ -26,3 +26,5 @@
 
 ### [Commands](https://github.com/maucon/MCEndgame-fabric/wiki/Commands)
 ***
+
+### [Analytics](https://github.com/maucon/MCEndgame-fabric/wiki/Analytics)
