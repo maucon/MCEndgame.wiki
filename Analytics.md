@@ -1,5 +1,4 @@
-# Analytics
- 
+
 MCEndgame collects anonymous gameplay events to help us understand how the mod is being played and improve the experience.
  
 ## What is collected
