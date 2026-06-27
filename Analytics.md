@@ -31,3 +31,6 @@ Open `config/mcendgame.json` and set `enableAnalytics` to `false`:
  
 The file is created automatically on first launch. Changes take effect on the next game start.
  
+## Open Source
+ 
+MCEndgame is open source. The full analytics implementation including the exact data being sent can be reviewed at [`src/main/kotlin/de/fuballer/mcendgame/main/component/analytics/AnalyticsService.kt`](https://github.com/maucon/MCEndgame-fabric/blob/master/src/main/kotlin/de/fuballer/mcendgame/main/component/analytics/AnalyticsService.kt).
