@@ -17,7 +17,7 @@ Every event also includes your mod version and a timestamp.
 We use this data to:
 - Balance dungeon difficulty based on real player loadouts
 - Identify which mod versions are in use
-- Understand common causes of death
+- Understand common causes of deaths in dungeons
 
 ## How to disable
  
