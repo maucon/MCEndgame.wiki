@@ -1,30 +1,30 @@
 ***
-### [Home](https://github.com/maucon/MCEndgame-fabric/wiki)
+### [Home](https://github.com/maucon/MCEndgame/wiki)
 
 ***
 
-### [Getting Started](https://github.com/maucon/MCEndgame-fabric/wiki/Getting-Started)
+### [Getting Started](https://github.com/maucon/MCEndgame/wiki/Getting-Started)
 
 ***
 
-### [Gameplay](https://github.com/maucon/MCEndgame-fabric/wiki/Gameplay)
-* [Dungeon Device](https://github.com/maucon/MCEndgame-fabric/wiki/Dungeon-Device)
-* [Dungeons](https://github.com/maucon/MCEndgame-fabric/wiki/Dungeons)
-* [Enemies](https://github.com/maucon/MCEndgame-fabric/wiki/Enemies)
-* [Bosses](https://github.com/maucon/MCEndgame-fabric/wiki/Bosses)
+### [Gameplay](https://github.com/maucon/MCEndgame/wiki/Gameplay)
+* [Dungeon Device](https://github.com/maucon/MCEndgame/wiki/Dungeon-Device)
+* [Dungeons](https://github.com/maucon/MCEndgame/wiki/Dungeons)
+* [Enemies](https://github.com/maucon/MCEndgame/wiki/Enemies)
+* [Bosses](https://github.com/maucon/MCEndgame/wiki/Bosses)
 
 ***
 
 ### Loot
 * Equipment
-* [Custom Attributes](https://github.com/maucon/MCEndgame-fabric/wiki/Custom-Attributes)
+* [Custom Attributes](https://github.com/maucon/MCEndgame/wiki/Custom-Attributes)
 * Crystals
 * Totems
 * Aspects
 
 ***
 
-### [Commands](https://github.com/maucon/MCEndgame-fabric/wiki/Commands)
+### [Commands](https://github.com/maucon/MCEndgame/wiki/Commands)
 ***
 
-### [Analytics](https://github.com/maucon/MCEndgame-fabric/wiki/Analytics)
+### [Analytics](https://github.com/maucon/MCEndgame/wiki/Analytics)
