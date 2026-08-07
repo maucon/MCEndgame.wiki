@@ -1,18 +1,18 @@
 **Dungeons** are procedurally generated structures located in dedicated dimensions, seperate from the normal world.<br>
-Most of the gameplay loop takes place inside dungeons, where players fight [enemies](https://github.com/maucon/MCEndgame-fabric/wiki/Enemies) and collect loot.
+Most of the gameplay loop takes place inside dungeons, where players fight [enemies](https://github.com/maucon/MCEndgame/wiki/Enemies) and collect loot.
 
 ---
 
 ## Entering Dungeons
 
-Entering a dungeon requires a [dungeon device](https://github.com/maucon/MCEndgame-fabric/wiki/Dungeon-Device).<br>
+Entering a dungeon requires a [dungeon device](https://github.com/maucon/MCEndgame/wiki/Dungeon-Device).<br>
 After placing the device, interact with it and press the "Open" button to generate a new dungeon. This creates six portals leading to that dungeon.
 
 Interact with a portal to enter.<br>
 - each portal can only be used once
 - a portal closes immediately after use
 
-<img src="https://raw.githubusercontent.com/maucon/MCEndgame-fabric/refs/heads/master/assets/images/dungeons.png" alt="MCEndgame Banner" width="600"> 
+<img src="https://raw.githubusercontent.com/maucon/MCEndgame/refs/heads/master/assets/images/dungeons.png" alt="MCEndgame Banner" width="600"> 
 
 ---
 
@@ -20,7 +20,7 @@ Interact with a portal to enter.<br>
 
 Dungeons can be exited in the following ways:
 - via the portal at its entrance 
-- via portals that appear in boss rooms after defeating the [boss](https://github.com/maucon/MCEndgame-fabric/wiki/Bosses)
+- via portals that appear in boss rooms after defeating the [boss](https://github.com/maucon/MCEndgame/wiki/Bosses)
 
 ### Death & Rejoining
 Dying inside a dungeon respawn the player at the dungeon device.
@@ -77,7 +77,7 @@ Some of the effects aspects can have are:
 - grant more loot in exchange for stronger enemies
 - force special encounters
 
-<img src="https://raw.githubusercontent.com/maucon/MCEndgame-fabric/refs/heads/master/assets/images/aspects.png" alt="MCEndgame Banner" width="600"> 
+<img src="https://raw.githubusercontent.com/maucon/MCEndgame/refs/heads/master/assets/images/aspects.png" alt="MCEndgame Banner" width="600"> 
 
 ---
 
