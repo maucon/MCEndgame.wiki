@@ -1,5 +1,7 @@
 Crystals are consumable items used at the **Crystal Forge** to modify equipment. Each type applies a different effect when used on an item, and drop from bosses in dungeons.
- 
+
+<img src="https://raw.githubusercontent.com/maucon/MCEndgame/refs/heads/master/assets/images/crystals.png" alt="Crystals" width="600">  
+
 ## Types
  
 - **Calibration Crystal** — Rerolls the values of an item's attributes that have a variable range, without changing which attributes are present.
