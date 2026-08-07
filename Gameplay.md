@@ -33,7 +33,8 @@ Gear is built around a custom **attribute system**, giving items unique stats an
 - **Crystals**, used at the **Crystal Forge**, modify equipment: rerolling attributes, upgrading them, or corrupting items for higher-risk/higher-reward outcomes
 - **Totems** provide bonuses while inside dungeons only, adding a separate power layer for endgame content without affecting vanilla balance
 - **Aspects** are socketed into the Dungeon Device before entry to customize a run's risk and reward
-# Core Loop
+
+## Core Loop
  
 1. Configure level and Aspects at the Dungeon Device
 2. Clear a procedurally generated dungeon and defeat the boss
