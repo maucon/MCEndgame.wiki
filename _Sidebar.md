@@ -16,7 +16,7 @@
 ***
 
 ### Loot
-* Equipment
+* [Equipment](https://github.com/maucon/MCEndgame/wiki/Equipment)
 * [Custom Attributes](https://github.com/maucon/MCEndgame/wiki/Custom-Attributes)
 * [Crystals](https://github.com/maucon/MCEndgame/wiki/Crystals)
 * [Totems](https://github.com/maucon/MCEndgame/wiki/Totems)
