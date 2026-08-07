@@ -20,7 +20,7 @@
 * [Custom Attributes](https://github.com/maucon/MCEndgame/wiki/Custom-Attributes)
 * [Crystals](https://github.com/maucon/MCEndgame/wiki/Crystals)
 * [Totems](https://github.com/maucon/MCEndgame/wiki/Totems)
-* Aspects
+* [Aspects](https://github.com/maucon/MCEndgame/wiki/Aspects)
 
 ***
 
