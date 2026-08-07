@@ -1,8 +1,6 @@
-# Gameplay
- 
 MCEndgame extends Minecraft's endgame with repeatable dungeon content, gear progression, and ARPG-style itemization. This page covers the core gameplay loop.
  
-## Dungeon Device
+# Dungeon Device
  
 The **Dungeon Device** is the entry point into dungeon content. Interacting with it opens a menu where players configure and launch a run.
  
@@ -14,13 +12,13 @@ From this menu, players can:
 - Access **Totems**, **Item Filter**, and **Killer** settings
 Breaking the device drops its contents.
  
-## Dungeons
+# Dungeons
  
 Dungeons are procedurally generated using a room-based system, producing a different layout each run. They contain custom enemies, including special variants with unique mechanics and loot, and end in a boss fight.
  
 **Bosses** use custom AI with distinct attack patterns and animations, requiring players to learn and adapt rather than relying on gear alone.
  
-## Level Progression
+# Level Progression
  
 Each player has a **dungeon level** that scales enemy difficulty and rewards. Level increases with **level progress**, gained by clearing dungeons.
  
@@ -28,14 +26,14 @@ Each player has a **dungeon level** that scales enemy difficulty and rewards. Le
 - The level can be set to allow for lower level dungeons to be run
 - Progress and level can also be adjusted by moderators via `/dungeonlevel`
 
-## Itemization
+# Itemization
  
 Gear is built around a custom **attribute system**, giving items unique stats and effects beyond vanilla equipment. This supports build variety across different playstyles.
  
 - **Crystals**, used at the **Crystal Forge**, modify equipment: rerolling attributes, upgrading them, or corrupting items for higher-risk/higher-reward outcomes
 - **Totems** provide bonuses while inside dungeons only, adding a separate power layer for endgame content without affecting vanilla balance
 - **Aspects** are socketed into the Dungeon Device before entry to customize a run's risk and reward
-## Core Loop
+# Core Loop
  
 1. Configure level and Aspects at the Dungeon Device
 2. Clear a procedurally generated dungeon and defeat the boss
