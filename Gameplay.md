@@ -7,8 +7,8 @@ MCEndgame extends Minecraft's endgame with repeatable dungeon content, gear prog
 The **Dungeon Device** is the entry point into dungeon content. Interacting with it opens a menu where players configure and launch a run.
  
 From this menu, players can:
-- Set their **dungeon level**, which controls difficulty and enemy scaling
-- **Lock** their level to prevent it from resetting after a run
+- See their current **dungeon level**, which controls difficulty and enemy scaling
+- Set their level to allow to run lower level dungeons
 - Socket **Aspects** to modify the dungeon (extra bosses, increased enemy strength, higher loot/spawn rates)
 - Launch a **training dungeon** for practice
 - Access **Totems**, **Item Filter**, and **Killer** settings
@@ -25,9 +25,9 @@ Dungeons are procedurally generated using a room-based system, producing a diffe
 Each player has a **dungeon level** that scales enemy difficulty and rewards. Level increases with **level progress**, gained by clearing dungeons.
  
 - Raising the level increases difficulty and reward potential
-- A **client-set level limit**, based on the player's highest level reached, caps how high the level can be set manually
-- The level can be **locked** to prevent it from dropping after a run
+- The level can be set to allow for lower level dungeons to be run
 - Progress and level can also be adjusted by moderators via `/dungeonlevel`
+
 ## Itemization
  
 Gear is built around a custom **attribute system**, giving items unique stats and effects beyond vanilla equipment. This supports build variety across different playstyles.
