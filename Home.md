@@ -3,4 +3,4 @@
 Welcome to the **MCEndgame** wiki! This wiki is written for **players** and explains what the mod adds, how to get started, and where to find detailed guides.
 
 ## What is MCEndgame?
-**MCEndgame** is a Minecraft Fabric mod that enhances the endgame experience by introducing new layers of progression, challenging dungeons, powerful custom gear, and a deep itemization system.
+**MCEndgame** is a Minecraft mod that aims to make Minecraft's endgame more engaging through repeatable dungeon content, meaningful gear progression, and ARPG-inspired itemization.
