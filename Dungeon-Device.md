@@ -1,72 +1,31 @@
-The **Dungeon Device** is the main entry point for interacting with the mod.
-
-Using this block the player can open portals to increasingly difficult [dungeons](https://github.com/maucon/MCEndgame-fabric/wiki/Dungeons) filled with [enemies](https://github.com/maucon/MCEndgame-fabric/wiki/Enemies), [bosses](https://github.com/maucon/MCEndgame-fabric/wiki/Bosses) and special encounters.
-
----
-## Obtaining the Dungeon Device
-
-The recipe requires:
-- 1× Nether Star
-- 4× Netherite Ingot
-- 4× Obsidian
-
-The recipe unlocks once the player acquires a Nether Star.
-
-![alt](https://cdn.discordapp.com/attachments/1493256318449090734/1493256436434604092/dungeon_device_recipe.png?ex=69de4eed&is=69dcfd6d&hm=66ab15ab6a8a60d22aeb7a16b2f0ddfd12f99de6e1cd2a79b6321fe9a3a51acb&)
-
-The mod focuses on late-game gear progression, which is why the dungeon device is gated behind defeating the wither and obtaining netherite.
-
----
-
-## Using the Dungeon Device
-
-Interacting with the block opens the dungeon device screen, where the player can access its features and useful information.
-
-<img src="https://cdn.discordapp.com/attachments/1493256318449090734/1493259483965554708/dungeon_device_screen.png?ex=69de51c4&is=69dd0044&hm=8db8f3477df72cbec9333b997a59eb2d10449971a14fcd38f94459d4f5d62d06&" alt="Dungeon Device Screen" width="600">  
-
-### "Open" Button
-
-Generate a new dungeon and open six portals leading to it. Interact with any portal to enter.<br>
-When a new dungeon is created, all previously opened portals are closed.
-
----
-
-### Aspect Slots
-
-The 2x2 slot grid allows players to place aspects that modify dungeons.<br>
-Up to four aspects can be placed inside to apply their effects:
-
-Possible effects include:
-- increased enemy density
-- improved equipment drop rate
-- special encounters
-
-![alt](https://cdn.discordapp.com/attachments/1493256318449090734/1493262673926946947/dungeon_device_aspects.png?ex=69de54bc&is=69dd033c&hm=9a6415855d052ccd08e0ef1baaff721856a84505c16b8e7cc3237f88a13fe419&)
-
-When a dungeon is created, up to one item from each stack is consumed.<br>
-Aspects are not removed if they are:
-- blocked by another aspect
-- exceed their types allowed limit
-
----
-
-### Command Shortcuts
-
-The three icons on the left open useful screens, which can also be accessed via chat [commands](https://github.com/maucon/MCEndgame-fabric/wiki/Commands):
-
-| Button | Command | Functionality |
-|--------|---------|----------------|
-| **Dungeon Totems** | /totems | Place collected totems inside to gain their effects in dungeons. |
-| **Dungeon Filter** | /dungeonfilter | Configure a blacklist of items you don't want to pick up in dungeons. |
-| **Latest Killer** | /killer | Inspect the gear and status effects of your last killer. |
-
----
-
-### Dungeon Modifiers
-
-On the right side is a tabbed panel that displays modifiers affecting enemies.<br>
-These scale with the player's dungeon level.
-
-Enemy [attributes](https://github.com/maucon/MCEndgame-fabric/wiki/Custom-Attributes) apply to all enemies in dungeons, including bosses.<br>
-Boss attributes apply only to minibosses in the dead-end boss arenas.
-
+The Dungeon Device is the block used to configure and enter dungeons. Interacting with it opens a menu covering level, difficulty modifiers, and dungeon-related settings.
+ 
+# Level Controls
+ 
+- **Current level** is displayed and controls dungeon difficulty and enemy scaling.
+- **+ / -** buttons adjust the level up or down before entering. Lowering the level lets you run easier dungeons; raising it increases difficulty and rewards.
+- Adjusting the level resets your current level progress.
+- **Level limit:** the level can only be increased up to a percentage of your highest level reached. This cap rises as your highest reached level increases. Attempting to go above it disables the increase button, with a tooltip explaining the limit and your highest reached level.
+- **Lock:** toggles whether your level resets after a run. When locked, the level stays fixed regardless of run outcome. If your level is currently above the increase limit, the decrease button shows a warning that it can still be lowered manually.
+# Aspects
+ 
+Aspects can be socketed into the Dungeon Device to modify the dungeon before entry — adding bosses, increasing enemy strength, boosting loot/spawn rates, and similar effects.
+ 
+# Attribute Panel
+ 
+A collapsible side panel (toggled via the arrow button) shows the enemy and boss attribute scaling for the currently selected level, letting players preview how difficulty will scale before entering.
+ 
+# Actions
+ 
+- **Open Dungeon** — launches a normal dungeon run at the configured level and closes the menu.
+- **Training Dungeon** — launches a training dungeon for practice, separate from normal progression.
+# Quick Access Buttons
+ 
+The menu also links directly to:
+- **Totems** (`/totems`)
+- **Item Filter** (`/dungeonfilter`)
+- **Killer** (`/killer`)
+# Breaking the Device
+ 
+Destroying the Dungeon Device drops its contents.
+ 
