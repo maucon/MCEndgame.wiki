@@ -22,7 +22,7 @@ All Enemies are scaled by the dungeon level.
 
 Some aspects can be used to further scale the difficulty in exchange for more rewards.
 
-<img src="https://raw.githubusercontent.com/maucon/MCEndgame-fabric/refs/heads/master/assets/images/difficulty.png" alt="Difficulty Scaling" width="600"> 
+<img src="https://raw.githubusercontent.com/maucon/MCEndgame/refs/heads/master/assets/images/difficulty.png" alt="Difficulty Scaling" width="600"> 
 
 ---
 
