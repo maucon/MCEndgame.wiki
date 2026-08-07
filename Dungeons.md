@@ -83,7 +83,7 @@ Some of the effects aspects can have are:
 
 ## Dungeon Type
 
-Dungeon types determine the dungeons structure (nether or stronghold) and define the monster variety.
+Dungeon types determine the dungeons structure and define the monster variety.
 
 Each player has a current dungeon type that is used for dungeons opened by it.<br>
 This dungeon type gets rerolled upon completing a dungeon.
