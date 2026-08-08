@@ -1,5 +1,9 @@
 The Dungeon Device is the block used to configure and enter dungeons. Interacting with it opens a menu covering level, difficulty modifiers, and dungeon-related settings.
- 
+
+<img src="https://github.com/maucon/MCEndgame/blob/master/assets/images/wiki/dungeon_device_screen.png?raw=true" alt="Dungeon Device Screen" width="600"> 
+<br>
+<img src="https://github.com/maucon/MCEndgame/blob/master/assets/images/wiki/dungeon_device_recipe.png?raw=true" alt="Dungeon Device Crafting Recipe" width="600">   
+
 ## Level Controls
  
 - **Current level** is displayed and controls dungeon difficulty and enemy scaling.
@@ -9,8 +13,10 @@ The Dungeon Device is the block used to configure and enter dungeons. Interactin
 - **Lock:** toggles whether your level resets after a run. When locked, the level stays fixed regardless of run outcome. If your level is currently above the increase limit, the decrease button shows a warning that it can still be lowered manually.
 ## Aspects
  
+<img src="https://github.com/maucon/MCEndgame/blob/master/assets/images/wiki/dungeon_device_aspects.png?raw=true" alt="Dungeon Device Aspects" width="300"> 
+
 Aspects can be socketed into the Dungeon Device to modify the dungeon before entry — adding bosses, increasing enemy strength, boosting loot/spawn rates, and similar effects.
- 
+
 ## Attribute Panel
  
 A collapsible side panel (toggled via the arrow button) shows the enemy and boss attribute scaling for the currently selected level, letting players preview how difficulty will scale before entering.
@@ -19,13 +25,9 @@ A collapsible side panel (toggled via the arrow button) shows the enemy and boss
  
 - **Open Dungeon** — launches a normal dungeon run at the configured level and closes the menu.
 - **Training Dungeon** — launches a training dungeon for practice, separate from normal progression.
-## Quick Access Buttons
- 
+
 The menu also links directly to:
 - **Totems** (`/totems`)
 - **Item Filter** (`/dungeonfilter`)
 - **Killer** (`/killer`)
-## Breaking the Device
- 
-Destroying the Dungeon Device drops its contents.
  
