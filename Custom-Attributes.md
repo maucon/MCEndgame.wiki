@@ -1,6 +1,8 @@
 MCEndgame introduces custom attributes that can modify entity stats beyond vanilla Minecraft.
 These attributes affect a wide range of categories, including damage output, survivability, mobility, and more.
 
+<img src="https://github.com/maucon/MCEndgame/blob/master/assets/images/wiki/custom_attributes.png?raw=true" alt="Bosses" width="600"> 
+
 Attributes can be applied through various sources, such as:
 - Equipment (armor, weapons, tools)
 - Totems
@@ -55,13 +57,12 @@ Final result: **195** damage
 
 ***
 
-## Elemental Damage
-MCEndgame introduces a new damage type: **Elemental Damage**.
-By default, players have 0 Elemental Damage.
+## Spell Damage
+MCEndgame introduces a new damage type: **Spell Damage**.
+By default, entities have 0 Spell Damage.
 This value can be increased through custom attributes on equipment and other systems.
 
-When dealing damage, attacks are split into two components:
-- **Attack Damage**: mitigated by Armor
-- **Elemental Damage**: mitigated by Ward
+When dealing damage with a spell (bosses for example cast spells), the damage dealt is scaled by the entities spell damage.
+Spell damage can be mitigated by spell damage resistance.
 
 ***
