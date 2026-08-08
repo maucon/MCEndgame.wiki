@@ -16,7 +16,7 @@
 | [Fabric API](https://modrinth.com/mod/fabric-api)                         | -      |
 | [Fabric Language Kotlin](https://modrinth.com/mod/fabric-language-kotlin) | Enable Kotlin |
 | [Fantasy](https://github.com/NucleoidMC/fantasy)                          | Creation of temporary dimensions        |
-| [Geckolib](https://modrinth.com/mod/geckolib)                             | Custom Entities and Animations                |
+| [Geckolib](https://modrinth.com/mod/geckolib)                             | Loading Entities and Animations                |
 > See used version in the project [README](https://github.com/maucon/MCEndgame/blob/master/README.md#dependencies)
 
 ***
