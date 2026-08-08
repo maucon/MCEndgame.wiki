@@ -20,7 +20,7 @@ The `dungeonfilter` command opens a chest-like interface where you can choose it
 To add an item to the filter, open the UI and click the item in your inventory while the menu is open. This will mark it so the item type is not picked up automatically.
 To remove an item type from the blacklist, click it directly inside the dungeonfilter interface again.
 
-<img src="https://cdn.discordapp.com/attachments/1493256318449090734/1493262483140640798/D7269E10-1EB4-4FDA-9E62-4F53FE264013.png?ex=69de548f&is=69dd030f&hm=842b335774ab184255c098c5220845a05dca193ad6b66fef2910710408381e35" alt="Dungeonfilter Screen" width="400">
+<img src="https://github.com/maucon/MCEndgame/blob/master/assets/images/wiki/dungeon_filter.png?raw=true" alt="Dungeon Filter Screen" width="400"> 
 
 > “Item type” refers to the base item category, ignoring any attributes such as enchantments, durability, or other modifiers. For example, if you click an enchanted iron chestplate, the filter will add iron chestplates as a whole, meaning all iron chestplates, regardless of enchantments or attributes, will be excluded from being picked up automatically.
 
@@ -31,7 +31,7 @@ To remove an item type from the blacklist, click it directly inside the dungeonf
 Shows the **latest killer** UI for a player, showing equipment and status effects for the entity that last killed your or a player of your choosing.
 You can hover over the equipment and status effects to see more details.
 
-<img src="https://cdn.discordapp.com/attachments/1493256318449090734/1493266722864758826/aa22.png?ex=69de5882&is=69dd0702&hm=a60e159ea9ab0f3858baedbddc939b1a182050bbf5186f1f8cec5cfc51f3c0b2" alt="Killer Screen" width="400">
+<img src="https://github.com/maucon/MCEndgame/blob/master/assets/images/wiki/killer_screen.png?raw=true" alt="Killer Screen" width="400">
 
 | Usage              | Effect                                                                   |
 |--------------------|--------------------------------------------------------------------------|
@@ -48,7 +48,7 @@ Opens the **totem** management screen for your equipped dungeon totems.
 From here, you can add or remove totems in your current loadout.
 You can only modify your totem loadout while not currently inside a dungeon.
 
-<img src="https://cdn.discordapp.com/attachments/1493256318449090734/1493272943646736465/0BF452EC-B18A-4A6D-BBF5-3DC53A1824B6.png?ex=69de5e4d&is=69dd0ccd&hm=1b3badaccf640eb0a868da2ac19e4086a5034a2187d13a9d2b4aa6b7d533527c" alt="Totem Screen" width="400">
+<img src="https://github.com/maucon/MCEndgame/blob/master/assets/images/wiki/totem_screen.png?raw=true" alt="Totem Screen" width="400">
 
 The interface is organized into rows based on totem type, from bottom to top:
 - Row 1: Basic
