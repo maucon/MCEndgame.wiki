@@ -3,6 +3,7 @@ MCEndgame collects anonymous gameplay events to help us understand how the mod i
  
 ## What is collected
  
+Analytics are sent by the server only; clients do not transmit any data.
 No personal data is collected. All data is tied to a randomly generated session ID that is discarded when the game closes.
  
 | Event | Data |
