@@ -13,5 +13,5 @@ Crystals are consumable items used at the **Crystal Forge** to modify equipment.
 ## Other Crystals
 
 - **Imitation Crystal** — Drops from the beastweaver pinnacle boss. Creates an identical copy of an equipment item.
-- **Synthesized Crystal** — Drops from bandits. Removes a random attribute and adds an attribute of a specific type.
+- **Synthesized Crystal** — Drops from bandits. Removes a random attribute and adds an attribute of a specific type. Cannot be used on unique items.
  
