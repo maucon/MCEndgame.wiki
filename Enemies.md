@@ -50,7 +50,7 @@ They are guaranteed to drop an aspect item.
 Bandits are powerful player-like enemies with pre-defined equipment sets.<br>
 They are guaranteed to drop at least one synthesized crystal.
 
-<img src="https://github.com/maucon/MCEndgame/blob/master/assets/images/wiki/bandit.png?raw=true" alt="Bandit" width="250"> 
+<img src="https://github.com/maucon/MCEndgame/blob/master/assets/images/wiki/bandit.png?raw=true" alt="Bandit" width="280"> 
 
 ---
 
