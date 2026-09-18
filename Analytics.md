@@ -10,6 +10,8 @@ Open `config/mcendgame.json` and set `sendAnalytics` to `false`:
 }
 ```
 
+The file is created automatically on first launch. Changes take effect on the next game start.
+
 ## What is collected
 
 Analytics are sent by the server only; clients do not transmit any data.
@@ -41,8 +43,6 @@ We use this data to:
 - Tune boss, elite, and loot goblin encounters
 - Evaluate the Scarred One and totem encounter mechanics
 - Understand how dungeon seeds and aspects affect gameplay
-
-The file is created automatically on first launch. Changes take effect on the next game start.
 
 ## Changelog
 
