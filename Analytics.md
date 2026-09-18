@@ -17,13 +17,14 @@ No personal data is collected. All data is tied to a randomly generated session 
 
 | Event | Data |
 |---|---|
-| **Dungeon Join** | Dungeon data, gamemode, armor, hotbar, offhand |
-| **Player Death** | Dungeon data, armor, hotbar, offhand, active effects, killer entity and equipment |
+| **Dungeon Join** | Dungeon data, gamemode, armor, hotbar, offhand, totems |
+| **Player Death** | Dungeon data, armor, hotbar, offhand, totems, active effects, killer entity and equipment |
 | **Dungeon Boss Killed** | Dungeon data, boss type, loadouts of all players present |
 | **Loot Goblin Killed** | Dungeon data, enemy loadout |
 | **Elite Killed** | Dungeon data, enemy loadout |
 | **Totem Encounter Started** | Dungeon data |
 | **Scarred One Selected** | Dungeon data, whether accepted, positive effects, negative effects |
+| **Bandit Killed** | Dungeon data, bandit type |
 
 **Dungeon data** includes the dungeon seed, dungeon level, dungeon aspects, and time since creation.
 
@@ -50,6 +51,7 @@ The file is created automatically on first launch. Changes take effect on the ne
 | < 1.4.0 | No analytics |
 | 1.4.0 | Added Dungeon Join, Player Death |
 | 1.6.1 | Added Dungeon Boss Killed, Loot Goblin Killed, Elite Killed, Totem Encounter Started, Scarred One Selected |
+| 1.7.0 | Added Bandit Killed |
 
 ## Open Source
 
