@@ -13,7 +13,6 @@ Each possible attribute rolls at a **tier**, and lower tiers are better, giving 
 Unique items are special, named pieces of equipment (armor, weapons, and other tools) with a distinctive orange name. They differ from regular equipment in several ways:
  
 - The attributes they have are **fixed** and cannot be changed or rerolled.
-- They **can be corrupted**, applying a random corrupted effect on top of their base attributes.
 - They're designed to be **build-defining**, offering unique effects rather than just stat rolls.
 
 Unique items drop from enemies wearing them inside a dungeon or directly from bosses, with each boss tied to its own unique item.
