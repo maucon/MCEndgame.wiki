@@ -1,9 +1,3 @@
-# Attributes
-
-**Attributes** are modifiers that change player or entity properties.
-
----
-
 ## Vanilla Attributes
 
 | Attribute                            | Display Text             | Additional Explanation |
