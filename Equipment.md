@@ -14,5 +14,6 @@ Unique items are special, named pieces of equipment (armor, weapons, and other t
  
 - The attributes they have are **fixed** and cannot be changed or rerolled.
 - They're designed to be **build-defining**, offering unique effects rather than just stat rolls.
+- They can have clear downsides as a cost for strong upsides.
 
 Unique items drop from enemies wearing them inside a dungeon or directly from bosses, with each boss tied to its own unique item.
