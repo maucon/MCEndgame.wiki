@@ -1,1 +1,1 @@
-Open an [issue](https://github.com/maucon/MCEndgame/issues) or join our [Discord](https://discord.gg/bteDygRJFg) if you have questions or find anything on the wiki unclear or in need of improvement.
+The wiki is updated on demand and may not always be accurate. If you have questions or something is unclear or needs improvement, join our [Discord](https://discord.gg/bteDygRJFg) or open an [issue](https://github.com/maucon/MCEndgame/issues).
