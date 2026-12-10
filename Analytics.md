@@ -28,7 +28,7 @@ No personal data is collected. All data is tied to a randomly generated session 
 | **Scarred One Selected** | Dungeon data, whether accepted, positive effects, negative effects |
 | **Bandit Killed** | Dungeon data, bandit type |
 
-**Dungeon data** includes the dungeon seed, dungeon level, dungeon aspects, and time since creation.
+**Dungeon data** includes the dungeon seed, dungeon level, dungeon aspects, dungeon tree and time since creation.
 
 **Item data** (armor, hotbar, mainhand, offhand) includes the item ID, enchantments, and custom item attributes.
 
