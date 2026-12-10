@@ -1,1 +1,1 @@
-Join the `Discussion` section if you have questions, or open an `issue` if anything is unclear or needs improvement.
+Open an [issue](https://github.com/maucon/MCEndgame/issues) or join our [Discord](https://discord.gg/bteDygRJFg) if you have questions or find anything on the wiki unclear or in need of improvement.
